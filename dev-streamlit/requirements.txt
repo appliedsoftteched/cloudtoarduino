@@ -1,0 +1,4 @@
+streamlit
+requests
+google-genai>=0.3.0 # Forces the latest SDK version for Gemini 2.0 support
+
